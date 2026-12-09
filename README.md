@@ -79,17 +79,24 @@
 ## 📊 GitHub Stats
  
 
+## 📊 GitHub Stats
+
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mashirohub&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ec4899&icon_color=8b5cf6&text_color=e5e7eb&ring_color=ec4899" alt="stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mashirohub&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=ec4899&text_color=e5e7eb" alt="top langs" />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution" />
+</p>
+
+<p align="center">
+  <img height="200" src="./profile-summary-card-output/dracula/3-stats.svg" alt="stats" />
+  <img height="200" src="./profile-summary-card-output/dracula/1-repos-per-language.svg" alt="repos per language" />
+</p>
+
+<p align="center">
+  <img height="200" src="./profile-summary-card-output/dracula/2-most-commit-language.svg" alt="most commit language" />
+  <img height="200" src="./profile-summary-card-output/dracula/4-productive-time.svg" alt="productive time" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Mashirohub&hide_border=true&background=0d1117&ring=ec4899&fire=f472b6&currStreakNum=f472b6&sideNums=8b5cf6&currStreakLabel=ec4899&sideLabels=a78bfa&dates=9ca3af" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mashirohub&bg_color=0d1117&color=f472b6&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=true" alt="activity graph" />
 </p>
  
 ---
