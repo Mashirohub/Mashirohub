@@ -150,9 +150,12 @@
  
 ## 🐍 Contribution Snake
  
-<!-- ต้องตั้งค่า GitHub Actions (Platane/snk) ก่อน ดูวิธีด้านล่างของไฟล์นี้ในแชท -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mashirohub/Mashirohub/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mashirohub/Mashirohub/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mashirohub/Mashirohub/output/github-contribution-grid-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/Mashirohub/Mashirohub/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
  
 ---
