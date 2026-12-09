@@ -78,21 +78,18 @@
  
 ## 📊 GitHub Stats
  
+
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mashirohub&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mashirohub&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="top langs" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mashirohub&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ec4899&icon_color=8b5cf6&text_color=e5e7eb&ring_color=ec4899" alt="stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mashirohub&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=ec4899&text_color=e5e7eb" alt="top langs" />
 </p>
- 
+
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mashirohub&theme=radical&hide_border=true" alt="streak" />
+  <img src="https://streak-stats.demolab.com/?user=Mashirohub&hide_border=true&background=0d1117&ring=ec4899&fire=f472b6&currStreakNum=f472b6&sideNums=8b5cf6&currStreakLabel=ec4899&sideLabels=a78bfa&dates=9ca3af" alt="streak" />
 </p>
- 
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mashirohub&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies" />
-</p>
- 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mashirohub&theme=react-dark&hide_border=true&area=true&color=ec4899&line=8b5cf6&point=ffffff" alt="activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mashirohub&bg_color=0d1117&color=f472b6&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=true" alt="activity graph" />
 </p>
  
 ---
@@ -146,17 +143,6 @@
 | ⚙️ C / C++ | ![](https://geps.dev/progress/45?dangerColor=ec4899&warningColor=a78bfa&successColor=8b5cf6) |
 | 🐘 PHP / Laravel | ![](https://geps.dev/progress/70?dangerColor=ec4899&warningColor=a78bfa&successColor=8b5cf6) |
  
----
- 
-## 🐍 Contribution Snake
- 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mashirohub/Mashirohub/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mashirohub/Mashirohub/output/github-contribution-grid-snake.svg" />
-    <img alt="snake animation" src="https://raw.githubusercontent.com/Mashirohub/Mashirohub/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
  
 ---
  
