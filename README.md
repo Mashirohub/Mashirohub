@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Mashiro header" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600..." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1200&color=F472B6&center=true&vCenter=true&width=700&height=60&repeat=true&lines=%3E+Hi%2C+I+am+Mashiro+_;%3E+Tanawat+Wongsanoa;%3E+Code+x+Anime+x+Coffee;%3E+PHP+%7C+Java+%7C+Dart+%7C+C%2B%2B+%7C+C" alt="Typing SVG" />
 
 <br/>
 ...>
@@ -25,7 +23,9 @@
 <table>
 <tr>
 <td width="55%">
- 
+
+ <img src="header.svg" width="100%" alt="Mashiro header" />
+
 - 👨‍💻 **ชื่อ:** Tanawat Wongsanoa (Mashiro)
 - 💻 **สายงาน:** Web / Mobile / Software Development
 - 🌱 **กำลังเรียนรู้:** Flutter, Java, C++, Data Structures
@@ -76,9 +76,6 @@
 </p>
  
 ---
- 
-## 📊 GitHub Stats
- 
 
 ## 📊 GitHub Stats
 
