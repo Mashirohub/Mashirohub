@@ -1,10 +1,11 @@
 <div align="center">
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Mashiro&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Tanawat%20Wongsanoa&descSize=20&descAlignY=60" width="100%" />
- 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F472B6&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Tanawat+(Mashiro);PHP+%7C+Java+%7C+Dart+%7C+C%2FC%2B%2B+Developer;Learning+something+new+every+day+%E2%9C%A8;Anime+%26+Code+%F0%9F%8C%B8" alt="Typing SVG" />
- 
+
+<img src="./assets/header.svg" width="100%" alt="Mashiro header" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600..." alt="Typing SVG" />
+
 <br/>
+...>
  
 <!-- เปลี่ยน assets/mashiro.gif เป็นไฟล์ GIF ของคุณ -->
 <img src="https://media1.tenor.com/m/a6S35wgiCOsAAAAC/deku-java.gif" width="420" alt="Deku Java" />
