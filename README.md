@@ -79,9 +79,7 @@
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution" />
-</p>
+
 
 <p align="center">
   <img height="200" src="./profile-summary-card-output/dracula/3-stats.svg" alt="stats" />
