@@ -5,7 +5,7 @@
 <br/>
 ...>
  
-<!-- เปลี่ยน assets/mashiro.gif เป็นไฟล์ GIF ของคุณ -->
+
 <img src="https://media1.tenor.com/m/a6S35wgiCOsAAAAC/deku-java.gif" width="420" alt="Deku Java" />
  
 <br/><br/>
